@@ -1,3 +1,2 @@
 # Day 23
-**tfcvdcvahbcwdchsbxhcwvbdahcvshbclioahbvjksbvkebvuayb. uwhjidbcjdcvidjvjidnvjndjivbsbvvfvauuybgwdygfyuwbgayfcdycftywag ydgygyagvdyvhsvgvcyavhvhvaigyvghvbhsvahjuhasvaa**
-1. dvavfsdvfv> vasvafvaev
+**today i practised jkwdncijwdbchuabchbksbdchubchuabkcdbchkdsbc**
